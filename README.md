@@ -54,6 +54,8 @@ BSc Data Science & AI — University of East London
 
 🔗 LinkedIn:www.linkedin.com/in/talha-shahbaz-183b1932a
 
+⭐ Leave a star if you find this useful!
+
 
 
 
